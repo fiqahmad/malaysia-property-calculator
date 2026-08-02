@@ -1,0 +1,53 @@
+{
+    "name": "fiqahmad/laravel-malaysia-property-calculator",
+    "description": "Malaysian property transaction cost calculators for Laravel — MOT stamp duty, loan agreement stamp duty, Solicitors' Remuneration Order legal fees, and RPGT, with all rate tables published to config so Budget updates never require a package upgrade.",
+    "keywords": [
+        "laravel",
+        "malaysia",
+        "stamp-duty",
+        "mot",
+        "rpgt",
+        "legal-fees",
+        "real-estate",
+        "property",
+        "lhdn"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Fiq Ahmad",
+            "homepage": "https://fiqahmad.dev"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0",
+        "phpunit/phpunit": "^10.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "FiqAhmad\\MalaysiaPropertyCalculator\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "FiqAhmad\\MalaysiaPropertyCalculator\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "FiqAhmad\\MalaysiaPropertyCalculator\\MalaysiaPropertyCalculatorServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true
+    }
+}
